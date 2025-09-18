@@ -117,7 +117,7 @@
 > > https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-id/annotation/label-name
 > > ```
 
-> > >* **Annotation (painting): Target id**
+> > >* **Annotation (painting): Target**
 > > > ```
  "id":
 https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-id/annotation/label-name-image
@@ -126,14 +126,16 @@ https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-id/ann
 > > > > **Annotation (painting): body:Image**
 ```
 "id":
-https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-id/annotation/label-name-image
+https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-id/full/full/0/default.jpg
 
 ```
+
 > > > > > **Annotation (painting): ImageService**
 ```
 "id":
-https://iiif-server.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000001
+https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-id
 ```
+
 
 
 
