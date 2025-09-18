@@ -106,10 +106,10 @@
 ### Canvas Levels
 * `"id"` is a URI that identifies the resource. Here is the hierarchy and pattern used for Atlases: 
 > * **Canvas** 
-```
-"id":
-https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-id/canvas/label-name
-```
+> > ```
+> > "id":
+> > https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-id/canvas/label-name
+> > ```
 
 > >* **AnnotationPage (painting annotations)**
 ```
