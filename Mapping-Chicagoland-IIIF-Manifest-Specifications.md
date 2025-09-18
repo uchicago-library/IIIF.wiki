@@ -105,36 +105,26 @@
 ```
 ### Canvas Levels
 * `"id"` is a URI that identifies the resource. Here is the hierarchy and pattern used for Atlases: 
+
 > * **Canvas** 
-> ```
-> "id":
->  https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-id/canvas/label-name
-> ```
+`"id": https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-id/canvas/label-name`
 
-> >* **AnnotationPage (painting annotations)**
-> > ```
-> > "id":
-> > https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-id/annotation/label-name
-> > ```
 
-> > >* **Annotation (painting): Target**
-> > > ```
- "id":
-https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-id/annotation/label-name-image
-```
+> * **AnnotationPage (painting annotations)**
+`"id": https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-id/annotation/label-name `
 
-> > > > **Annotation (painting): body:Image**
-```
-"id":
-https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-id/full/full/0/default.jpg
 
-```
+> * **Annotation (painting): Target**
+`"id": https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-id/annotation/label-name-image`
 
-> > > > > **Annotation (painting): ImageService**
-```
-"id":
-https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-id
-```
+> > **Annotation (painting): body:Image**
+> > `"id":https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-id/full/full/0/default.jpg`
+
+
+> > > **Annotation (painting): ImageService**
+> > > `"id":https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-id`
+
+
 
 
 
