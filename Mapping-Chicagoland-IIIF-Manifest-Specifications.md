@@ -242,5 +242,55 @@
     },  
 ```  
 ### Structures
-
+```
+"structures": [
+    {
+      "id": "https://iiif-collection.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/toc",
+      "type": "Range",
+      "label": {"en": ["Table of Contents"]},
+      "items": [
+        {
+          "id": "https://iiif-collection.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/cover",
+          "type": "Range",
+          "label": { "en": ["Cover"] },
+          "items": [
+            { "id": "https://iiif-server.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000001/canvas/cover", "type": "Canvas" }
+          ]
+        },
+        {
+          "id": "https://iiif-collection.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/index-map",
+          "type": "Range",
+          "label": { "en": ["Index Map"] },
+          "items": [
+            { "id": "https://iiif-server.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000002/canvas/Index-Map", "type": "Canvas" }
+          ]
+        },
+        {
+          "id": "https://iiif-collection.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/p3",
+          "type": "Range",
+          "label": { "en": ["3"] },
+          "items": [
+            { "id": "https://iiif-server.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000003/canvas/p3", "type": "Canvas" }
+          ]
+        },
+        {
+          "id": "https://iiif-collection.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/p4",
+          "type": "Range",
+          "label": { "en": ["4"] },
+          "items": [
+            { "id": "https://iiif-server.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000004/canvas/p4", "type": "Canvas" }
+          ]
+        },
+        {
+          "id": "https://iiif-collection.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/back-cover",
+          "type": "Range",
+          "label": { "en": ["Back Cover"] },
+          "items": [
+            { "id": "https://iiif-server.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000013/canvas/p13", "type": "Canvas" }
+          ]
+        }
+      ]
+    }
+  ]
+```
 
