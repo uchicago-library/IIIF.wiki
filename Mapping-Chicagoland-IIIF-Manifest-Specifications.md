@@ -187,5 +187,59 @@
 > > * AllMaps Annotation Link: `https://annotations.allmaps.org/maps/XXXXXXXXXXXXXXX/`
 > > * Individually cataloged item: `https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX`
 
+* **Here is an example of a canvas:**  
+```
+{
+      "id": "https://iiif-server.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000002/canvas/Index-Map",
+      "type": "Canvas",
+      "label": { "en": ["Index Map"] },
+      "height": 9202,
+      "width": 7495,
+
+       "seeAlso": [
+    {
+      "id": "https://iiif-server.lib.uchicago.edu/ark:61001/b2v51db9xg91",
+      "type": "Dataset",
+      "format": "application/json",
+      "label": { "en": ["Individually Cataloged Map"] },
+    },
+    {
+      "id": "https://viewer.allmaps.org/?url=https://annotations.allmaps.org/maps/2af28f87acc654ff/",
+      "type": "Dataset",
+      "format": "application/json",
+      "label": { "en": ["Allmaps Georeferencing Data for Map"] },
+      "profile": "https://allmaps.org/profile/georeference"
+     }
+    ],
+      "items": [
+        {
+          "id": "https://iiif-server.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000002/canvas/Index-Map",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://iiif-server.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000002/annotation/index-map-image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://iiif-server.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000002/full/full/0/default.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "height": 9202,
+                "width": 7495,
+                "service": [
+                  {
+                    "id": "https://iiif-server.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000002",
+                    "type": "ImageService2",
+                    "profile": "http://iiif.io/api/image/2/level2.json"
+                  }
+                ]
+              },
+              "target": "https://iiif-server.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000002/canvas/Index-Map"
+            }
+          ]
+        }
+      ]
+    },  
+```  
 
 
