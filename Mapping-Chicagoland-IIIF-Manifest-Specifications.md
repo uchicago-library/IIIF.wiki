@@ -182,14 +182,14 @@
 ```  
 
 ### Map Images
-* Map images will follow the same rules as above, with a `"seeAlso"` property added the canvas level. 
+* Map images will follow the same rules as above, with a `"seeAlso"` property added at the canvas level. 
 > * The `"seeAlso"` property will have two items linked within the section:
 > > * AllMaps Annotation Link: `https://annotations.allmaps.org/maps/XXXXXXXXXXXXXXX/`
 > > * Individually cataloged item: `https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX`
 
 * **Here is an example of a canvas:**  
 ```
-{
+   {
       "id": "https://iiif-server.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000002/canvas/Index-Map",
       "type": "Canvas",
       "label": { "en": ["Index Map"] },
@@ -241,5 +241,6 @@
       ]
     },  
 ```  
+### Structures
 
 
