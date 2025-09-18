@@ -13,12 +13,12 @@
 > example:
 > ```
 > "homepage": [
-> {
+>  {
 > "id": "https://iiif-server.lib.uchicago.edu/object/ark:61001/bXXXXXXXXXXX/file.pdf",
 > "type": "Text",<br>
 > label": {"en": ["Mapping Chicagoland"]},
 > "format": "text/html"
->   }
+>  }
 > ]
 ```
 
