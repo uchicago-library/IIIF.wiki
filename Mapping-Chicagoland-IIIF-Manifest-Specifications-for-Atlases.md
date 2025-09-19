@@ -9,7 +9,7 @@
 
 * The **`"behavior"`property** will be set to `"[individuals]"`
 > We are not using `"paged"` or `"unordered"`. The stakeholders would like to see each page of the atlas presented individually due to the number of atlases that have two-page spreads. Furthermore, they were concerned that presenting the images side by side might be confusing, given the type of information being displayed. 
-* For the **`"rights"` property** insert `"[https://creativecommons.org/licenses/by-nc-sa/4.0/"`
+* For the **`"rights"` property** insert `"http://creativecommons.org/licenses/by-nc/4.0/"`
 * The **`"requiredStatement"` property** will refer to the holding institution
 ```
 "requiredStatement":{
