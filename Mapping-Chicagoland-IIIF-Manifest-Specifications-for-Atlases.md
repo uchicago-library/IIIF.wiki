@@ -241,9 +241,11 @@
       ]
     },  
 ```  
-### Structures
+
+## Structures
 
 **Example Structure: **  
+
 ```
 "structures": [
     {
