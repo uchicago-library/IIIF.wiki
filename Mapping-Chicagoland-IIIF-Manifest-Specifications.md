@@ -1,15 +1,18 @@
-# Atlas Manifests: 
-## Manifest-Level
+# Manifest-Level Properties 
 * We are using IIIF Presentation API 3 so the **`@context`** will point to that:
 ```
 "@context":http://iiif.io/api/presentation/3/context.json"
 ```
-* The manifest level **`"label"` property** will use the title of the atlas 
+* The manifest level **`"label"` property** will use the title of the object
+> * Pull this from the metadata extracted from OCHRE.
+> * For atlases, the titles will have the alternate title appended by separating the two with a period. 
 * The manifest level **`"type"` property** will be set to `"Manifest"'
-
+## Behavior Property
 * The **`"behavior"`property** will be set to `"[individuals]"`
 > We are not using `"paged"` or `"unordered"`. The stakeholders would like to see each page of the atlas presented individually due to the number of atlases that have two-page spreads. Furthermore, they were concerned that presenting the images side by side might be confusing, given the type of information being displayed. 
+## Rights Property
 * For the **`"rights"` property** insert `"http://creativecommons.org/licenses/by-nc/4.0/"`
+## Required Statement Property
 * The **`"requiredStatement"` property** will refer to the holding institution
 ```
 "requiredStatement":{
@@ -17,14 +20,17 @@
   "value": {"en": {["insert-holding-institution"]
 }
 ```
+## Metadata Property
+* The project team identified the primary fields of metadata that should travel with the manifests for each map/atlas. 
+* The fields are pulled from OCHRE and then mapped into the manifests.
+* Blank fields can be deleted. 
 
-* The **`"metadata"` property** will have a specific set of fields pulled from ODS. 
 ```
 "metadata": [
   { "label": { "en": ["Title"] },               "value": { "en": ["[245 $a : $b / $c]"] } },
   { "label": { "en": ["Alternative Title"] },   "value": { "en": ["[246]"] } },
   { "label": { "en": ["Description"] },		"value": { "en": ["[short description of collection it is a part of]"] } },
-  { "label": { "en": ["Date"] },			"value": { "en": ["[YYYY]"] } },
+  { "label": { "en": ["Date"] },		"value": { "en": ["[YYYY]"] } },
   { "label": { "en": ["Language"] },            "value": { "en": ["[008/35–37 → human-readable language]"] } },
 
   { "label": { "en": ["Creator"] },             "value": { "en": ["[100]"] } },
@@ -56,6 +62,7 @@
 ]
 ```  
 
+## Homepage Property
 * The **`"homepage"` property** points to the **collection website**, not the Library's home webpage 
 ```
 "homepage": [
@@ -68,19 +75,7 @@
  ]  
 ```
 
-
-* The **`"rendering"` property** provides the URI of an alternate representation of the current resource, in this case, a structured PDF.
-```
-"rendering": [
- {
-   "id": "https://iiif-server.lib.uchicago.edu/object/ark:61001/b2XXXXXXXXXX/file.pdf",
-   "type": "Text",
-   "label": {"en": ["Download as PDF"]},
-   "format": "application/pdf"
- }
-]  
-```
-
+## Thumbnail Property
 * The **`"thumbnail"` property**
 > *  `"id"` should retain the same region, size, rotation, quality, and format across all manifests for the MCL project 
 > > `https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/00000001/full/500,/0/default.jpg`
@@ -102,7 +97,25 @@
         }
       ]  
 ```
-## Canvas Levels
+
+# Atlas-Specific Manifest Features 
+
+## Manifest-Level
+
+### Rendering Property
+* The **`"rendering"` property** provides the URI of an alternate representation of the current resource, in this case, a structured PDF.
+```
+"rendering": [
+ {
+   "id": "https://iiif-server.lib.uchicago.edu/object/ark:61001/b2XXXXXXXXXX/file.pdf",
+   "type": "Text",
+   "label": {"en": ["Download as PDF"]},
+   "format": "application/pdf"
+ }
+]  
+```
+
+## Canvas-Level
 * For every image a canvas and corresponding annotation (motivation as "painting") are needed. 
 * For every canvas the image height and width are needed at the canvas level and at the annotation level. 
 * The Image Service API should always be:  
