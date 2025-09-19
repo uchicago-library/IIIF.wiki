@@ -1,4 +1,4 @@
-# Key Components: 
+# Atlas Manifests: 
 ## Manifest-Level
 * We are using IIIF Presentation API 3 so the **`@context`** will point to that:
 ```
