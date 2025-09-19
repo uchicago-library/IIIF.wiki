@@ -243,6 +243,14 @@
 ```  
 
 ## Structures
+* The URI structures `"id"` property should follow this pattern: `"https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXXX/range/toc"` 
+* The structures `"label"' should list `"Table of Contents"`
+* The `"range"` property:
+> * range `"id"` property should follow this pattern `"https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXXX/range/insert-structure-label"`  
+> > example:
+> > > 1. For page types (i.e., cover, fly-leaf, pastedown): `"https://iiif-collection.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/cover"`
+> > > 2. For page numbers (i.e., 1, 2,3, 4): `"https://iiif-collection.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/p3"`
+> * canvas `"id"` property should have the corresponding canvas URI 
 
 **Example Structure: **  
 
