@@ -119,22 +119,22 @@
 * The **`"id"` property** is a URI that identifies the resource. Here is the hierarchy and pattern used for Atlases: 
 
 > * **Canvas**   
-`"id": https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-id/canvas/label-name`
+`"id": https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/canvas/label-name`
 
 > * **AnnotationPage (painting annotations)**  
-`"id": https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-id/annotation/label-name `
+`"id": https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/annotation/label-name `
 
 > > * **Annotation (painting): Target**   
-> `"id": https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-id/annotation/label-name-image`  
+> `"id": https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/annotation/label-name-image`  
 
 > > > * **Annotation (painting): body:Image**   
-> > > `"id":https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-id/full/full/0/default.jpg`  
+> > > `"id":https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/full/full/0/default.jpg`  
 
 > > > > * **Annotation (painting): ImageService**   
-> > > > `"id":https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-id`  
+> > > > `"id":https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no`  
   
 * The **Canvas `"target"`property** should match the Canvas `"id"`
-> `"id": https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-id/canvas/label-name`
+> `"id": https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/canvas/label-name`
 
 ### Non-Map Images
 * Non-map content refers to pages that do not contain map content and were not georeferenced (i.e., Covers, pastedowns, fly-leaves, and table of contents)
@@ -243,6 +243,7 @@
 ```  
 ### Structures
 
+**Example Structure: **  
 ```
 "structures": [
     {
