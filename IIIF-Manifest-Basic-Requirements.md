@@ -52,6 +52,21 @@
  ]  
 ```
 
+### Rendering Property
+* The **`"rendering"` property** provides the URI of an alternate representation of the current resource, in this case, a structured PDF.
+* We want to use our structured OCR'd PDFs for users, where possible, which is why we point to our PDF version. 
+
+```
+"rendering": [
+ {
+   "id": "https://iiif-server.lib.uchicago.edu/object/ark:61001/b2XXXXXXXXXX/file.pdf",
+   "type": "Text",
+   "label": {"en": ["Download as PDF"]},
+   "format": "application/pdf"
+ }
+]  
+```
+
 ## Thumbnail Property
 * The **`"thumbnail"` property**
 > *  `"id"` should retain the same region, size, rotation, quality, and format across all manifests for the MCL project 
