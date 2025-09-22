@@ -52,7 +52,7 @@
  ]  
 ```
 
-### Rendering Property
+## Rendering Property
 * The **`"rendering"` property** provides the URI of an alternate representation of the current resource, in this case, a structured PDF.
 * We want to use our structured OCR'd PDFs for users, where possible, which is why we point to our PDF version. 
 
