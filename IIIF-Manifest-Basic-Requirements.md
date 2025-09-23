@@ -24,7 +24,7 @@
 ```
 "requiredStatement":{
   "label": {"en": ["Attribution"]}, 
-  "value": {"en": {["insert-holding-institution"]
+  "value": {"en": {["insert-holding-institution"]}
 }
 ```
 ## Metadata Property
