@@ -133,6 +133,7 @@
 > `"id": https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/canvas/label-name`
 
 # Single-Sheet Specific Manifest Features 
+* Includes individually cataloged atlas sheet maps
 ## Manifest-Level
 ### See Also Property
 * Single sheet images have the `"seeAlso"` property at the manifest level, not at the canvas level. 
@@ -148,37 +149,16 @@
       "label": { "en": ["Allmaps Georeferencing Data for Map"] },
       "profile": "https://allmaps.org/profile/georeference"
      }
-```   
+```  
 
-## Structures Property
-* The URI structures `"id"` property should follow this pattern: `"https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXXX/range/toc"` 
-* The structures `"label"` should list `"Table of Contents"`
-* The `"range"` property:
-> * range `"id"` property should follow this pattern `"https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXXX/range/sheet"`  
-> > example: `"https://iiif-collection.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/sheet"`
-> * canvas `"id"` property should have the corresponding canvas URI 
-
-**Example Structure:**  
+### Part Of Property for Atlas Sheets
+* Atlas sheet images that were individually cataloged have the `"partOf"` property at the manifest level, not at the canvas level. 
+> * The `"partOf"` property will have one item linked within the section, the full book atlas permalink that it corresponds to. 
 
 ```
-"structures": [
-    {
-      "id": "https://iiif-collection.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/toc",
-      "type": "Range",
-      "label": {"en": ["Table of Contents"]},
-      "items": [
-        {
-          "id": "https://iiif-collection.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/sheet",
-          "type": "Range",
-          "label": { "en": ["Sheet"] },
-          "items": [
-            { "id": "https://iiif-server.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000001/canvas/sheet", "type": "Canvas" }
-          ]
-        }
-      ]
-    }
-  ]
-```  
+       "partOf": [{"id": "http://iiif-manifest.lib.uchicago.edu/b2XXXXXXXXXX", "type": "Manifest"}],
+```    
+
 
 # Atlas-Specific Manifest Features 
 
