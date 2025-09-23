@@ -1,8 +1,10 @@
 # Standard Manifest-Level Features
 * We are using IIIF Presentation API 3 so the **`@context`** will point to that:
+
 ```
-"@context":http://iiif.io/api/presentation/3/context.json"
+"@context": "http://iiif.io/api/presentation/3/context.json",
 ```
+
 * The manifest level **`"label"` property** will use the title of the object
 > * A placeholder title may be necessary if the objects are not cataloged yet and will be replaced during the 2nd round of manifest editing when the metadata fields are enhanced.
 
