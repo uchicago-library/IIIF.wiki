@@ -12,7 +12,7 @@
 
 ## Behavior Property
 * For books, 1-up, set to `"paged"` to display two images side-by-side 
-* For books, 2-page spreads set to `"individiuals"` to display one image at a time
+* For books, 2-page spreads set to `"individuals"` to display one image at a time
 * For photographs with no particular order, set to `"unordered"` 
 * For objects captured in parts running left-to-right set to `"continuous"`, which will display the images as a single continuous image
 
