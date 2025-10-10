@@ -41,7 +41,7 @@ Modeling refers to the process of structuring and describing digital objects (li
 
 Modeling decisions determine how users experience a singular object and more broadly an entire digital collection. The decisions made here will inform how digitization is undertaken as well as the extent at which description and organization of the digital surrogates is handled. 
 
-Questions typically asked during this process include: 
+## Typical Modeling Decisions
 * Object Behavior:
 > * How do you want the pages served to the viewer? side-by-side or `paged` , single images or `individuals` and so on
 > * Will layering be needed per image? or stitching? 
