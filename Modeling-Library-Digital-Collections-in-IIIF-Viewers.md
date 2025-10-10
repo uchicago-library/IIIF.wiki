@@ -11,10 +11,10 @@ Core Components:
 ## IIIF APIs Overview
 At the Library, you'll primarily work with two APIs for modeling digital collections: Image API and Presentation API. New versions of these APIS are released periodically, introducing enhancements and feature roll outs. Updates may impact existing workflows, automated manifest generation scripts, or functionality of IIIF-compatible viewers. Due to this, migration to a newer API version should always be discussed in advance with teams who support this infrastructure and resulting workflows. Currently supported APIs and versions are: **Image API 2.0** and **Presentation API 3.0**.
 
-| API           |   Function    | Documentation
-| ------------- | ------------- | -------------
-| Image API     | Delivers images in standard zoomable tiles and allows for image transformations (size, region, rotation, quality, format)  | [Image API 2](https://iiif.io/api/image/2.1/))
-| Presentation API | Describes the structure and relationships of digital objects (manifests, canvases, etc.) | [Presentation API 3](https://iiif.io/api/presentation/3.0/)
+| API           |   Purpose   | Documentation | Function
+| ------------- | ------------- | ------------- | -------------
+| Image API     | Delivers images in standard zoomable tiles and allows for image transformations (size, region, rotation, quality, format)  | [Image API 2](https://iiif.io/api/image/2.1/)) | Answers "What does it look like?"
+| Presentation API | Describes the structure and relationships of digital objects (manifests, canvases, etc.) | [Presentation API 3](https://iiif.io/api/presentation/3.0/) | Answers "What is it, and how should it be modeled?"
 
 Other APIs that exist but are not supported in our deployment: 
 * Search API which enables full-text search within an object through the viewer [https://iiif.io/api/search/2.0/](https://iiif.io/api/search/2.0/)
@@ -22,9 +22,10 @@ Other APIs that exist but are not supported in our deployment:
 ## Core Concepts
 |Concept       |  Description  | Example 
 |------------- | ------------- | -------------
-|Manifest| a JSON-LD document describing a single digital object (single image or multi-image) with information such as how the item should be displayed, utilizing technical, descriptive and structural metadata to model canvases, sequences, structuring, and linking of related services, objects, or data. | A digitized book, photograph, or map
-|Canvas|
-|Annotation|
-|AnnotationPage|
-|Range|
-|Collection|
+|Manifest| a JSON-LD document describing a single digital object (single image or multi-image) with information such as how the item should be displayed, utilizing technical, descriptive and structural metadata to model canvases, sequences, structuring, and linking of related services, objects, or data. | a digitized book, photograph, or map
+|Canvas| a coordinate surface (page, sheet, slide) on which images can be painted on for annotations | a page of a book 
+|Annotation| Associates content like a single image, text, audio, etc. with a specific region of a canvas, the most common being a 'painting annotation' which paints an image onto the canvas | a folio image painted onto a canvas
+|Range| dictates the navigational structure of the object for example chapters, map sheets, or a table of contents | "Chapter 1" "Plate 5-10" "Sheet 1-3"
+|Collection| groups manifests together, representing a higher-level organizational object or collection | "National Audubon Society Pamphlets 1932-1945"
+
+
