@@ -2,7 +2,7 @@
 under construction
 
 # IIIF Foundations
-IIIF (International Image Interoperability Framework) is a set of open standards for delivering, displaying, and sharing high-quality and often times complex digital image, audio, and video online at scale. It is community driven with a large international community developing and implementing the IIIF APIs. IIIF is backed by a consortium of leading cultural institutions. ([iiif.io](https://iiif.io/))
+IIIF (International Image Interoperability Framework) is a set of open standards for delivering, displaying, and sharing high-quality and often times complex digital image, audio, and video online at scale. It is community driven with a large international community developing and implementing the IIIF APIs. IIIF is backed by a consortium of leading cultural institutions. ([iiif.io](https://iiif.io/)) 
 
 Core Components:
 * IIIF utilizes a common language for describing digital objects in a machine-readable format based on JSON-LD (JavaScript Object Notation for Linked Data).
@@ -28,4 +28,11 @@ Other APIs that exist but are not supported in our deployment:
 |Range| dictates the navigational structure of the object for example chapters, map sheets, or a table of contents | "Chapter 1" "Plate 5-10" "Sheet 1-3"
 |Collection| groups manifests together, representing a higher-level organizational object or collection | "National Audubon Society Pamphlets 1932-1945"
 
+## Additional Resources
+* [Official IIIF site](https://iiif.io/))
+* [Presentation API 3.0 Specifications](https://iiif.io/api/presentation/3.0/))
+* [Image API 2.0 Specification](https://iiif.io/api/search/2.0/))
+* [IIIF Cookbook](https://iiif.io/api/cookbook/))
+* [IIIF Community Slack](https://bit.ly/iiif-slack))
+* [IIIF Community Tools List ](https://github.com/IIIF/awesome-iiif/)
 
