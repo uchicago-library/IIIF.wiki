@@ -42,6 +42,9 @@ Modeling refers to the process of structuring and describing digital objects (li
 Modeling decisions determine how users experience a singular object and more broadly an entire digital collection. The decisions made here will inform how digitization is undertaken as well as the extent at which description and organization of the digital surrogates is handled. 
 
 Questions typically asked during this process include: 
+* Object Behavior:
+> * How do you want the pages served to the viewer? side-by-side or `paged` , single images or `individuals` and so on
+> * Will layering be needed per image? or stitching? 
 * Physical Object Structuring: 
 > * How should objects be grouped and ordered? 
 > * How will structural hierarchies be expressed (e.g., parts, chapters, folios, plates)?
@@ -49,11 +52,14 @@ Questions typically asked during this process include:
 * Structural Metadata Linking:
 > * Utilizing `homePage` to point to a webpage about the object like the collection page
 > * Utilizing `rendering` to point to an alternate URI representation of the object like a PDF
-> * Utilizing `seeAlso` to link to a dataset such as XML or TEI data
+> * Utilizing `seeAlso` to link to a dataset such as XML, TEI, EAD or MARC record
 > * Utilizing `partOf` to link to other IIIF manifests related to this object 
 * Metadata: 
 > * What MARC metadata fields should be present in the manifest? 
 > * How should individual images or canvases be labeled?
-* 
+
+By defining the modeling components up front, it will help to provide clarity and consistency, ensuring the IIIF manifests accurately reflect the physical object or collection. 
+
+## 
 
 
