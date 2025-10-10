@@ -29,10 +29,31 @@ Other APIs that exist but are not supported in our deployment:
 |Collection| groups manifests together, representing a higher-level organizational object or collection | "National Audubon Society Pamphlets 1932-1945"
 
 ## Additional Resources
-* [Official IIIF site](https://iiif.io/))
-* [Presentation API 3.0 Specifications](https://iiif.io/api/presentation/3.0/))
-* [Image API 2.0 Specification](https://iiif.io/api/search/2.0/))
-* [IIIF Cookbook](https://iiif.io/api/cookbook/))
-* [IIIF Community Slack](https://bit.ly/iiif-slack))
+* [Official IIIF site](https://iiif.io/)
+* [Presentation API 3.0 Specifications](https://iiif.io/api/presentation/3.0/)
+* [Image API 2.0 Specification](https://iiif.io/api/search/2.0/)
+* [IIIF Cookbook](https://iiif.io/api/cookbook/)
+* [IIIF Community Slack](https://bit.ly/iiif-slack)
 * [IIIF Community Tools List ](https://github.com/IIIF/awesome-iiif/)
+
+# Modeling Principles
+Modeling refers to the process of structuring and describing digital objects (like books, manuscripts, photographs, and maps) so that they are accurately represented and displayed as well as, easily navigated across in a IIIF viewer. 
+
+Modeling decisions determine how users experience a singular object and more broadly an entire digital collection. The decisions made here will inform how digitization is undertaken as well as the extent at which description and organization of the digital surrogates is handled. 
+
+Questions typically asked during this process include: 
+* Physical Object Structuring: 
+> * How should objects be grouped and ordered? 
+> * How will structural hierarchies be expressed (e.g., parts, chapters, folios, plates)?
+> * How are related images connected (e.g., recto/verso, map sheets, MSI images)?
+* Structural Metadata Linking:
+> * Utilizing `homePage` to point to a webpage about the object like the collection page
+> * Utilizing `rendering` to point to an alternate URI representation of the object like a PDF
+> * Utilizing `seeAlso` to link to a dataset such as XML or TEI data
+> * Utilizing `partOf` to link to other IIIF manifests related to this object 
+* Metadata: 
+> * What MARC metadata fields should be present in the manifest? 
+> * How should individual images or canvases be labeled?
+* 
+
 
