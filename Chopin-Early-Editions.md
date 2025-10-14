@@ -57,7 +57,7 @@
       "id": "http://pi.lib.uchicago.edu/1001/cat/bib/10339788",
       "type": "Dataset",
       "format": "text/html",
-      "label": { "en": ["Allmaps Georeferencing Data for Map"] }
+      "label": { "en": ["Cataloging Record"] }
      },
      {
       "id": "https://www.lib.uchicago.edu/scrc/",
