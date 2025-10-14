@@ -65,7 +65,8 @@ The granularity of our modeling will affect how the user navigates a digital obj
 
 Key aspects to keep in mind when planning:
 * It is standard to have one manifest per digital object.
-* One collection-level manifest may be utilized in lieu of one object-level manifest for items that are multi-volume. The collection-level manifest can list each manifest for the individual volumes within it by using the `multi-part` behavior property value ([how-to](https://iiif.io/api/cookbook/recipe/0030-multi-volume/#:~:text=To%20create%20a%20single%20IIIF%20resource%20for%20a,other%20Manifests%20and%20Collections%20within%20its%20items%20property.). 
+* One collection-level manifest may be utilized in lieu of one object-level manifest for items that are multi-volume. The collection-level manifest can list each manifest for the individual volumes within it by using the `multi-part` behavior property value ([how-to](https://iiif.io/api/cookbook/recipe/0030-multi-volume/#:~:text=To%20create%20a%20single%20IIIF%20resource%20for%20a,other%20Manifests%20and%20Collections%20within%20its%20items%20property))
+
 * One collection-level manifest may group several related items such as a photo series, multi-volume works, or archival series
 * **Avoid manifests that contain several hundred or even thousand canvases**, they can degrade performance within the viewer. Instead, group them into logical parts within smaller manifests and build a collection-level manifest. 
 
