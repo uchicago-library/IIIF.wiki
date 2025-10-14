@@ -98,7 +98,7 @@
 
 ## Thumbnail Property
 * The **`"thumbnail"` property**
-> *  `"id"` should retain the same region, size, rotation, quality, and format across all manifests for the MCL project 
+> *  `"id"` should retain the same region, size, rotation, quality, and format across all manifests for this project
 > > `https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/00000001/full/500,/0/default.jpg`
 > * For IIIF Image API, we utilize Image Service 2 (see below). 
 
