@@ -119,11 +119,11 @@
       ]  
 ```
 
-# Standard Canvas Level Features
+##  Standard Canvas Level Features
 * For every image a canvas and corresponding annotation (motivation as "painting") are needed. 
 * For every canvas the image height and width are needed at the canvas level and at the annotation level. 
 
-## Image Service API
+### Image Service API
 * The Image Service API should always be:  
 ```
 "service": [
@@ -134,7 +134,7 @@
   }
 ]
 ```  
-## ID Property
+### ID Property
 * The **`"id"` property** is a URI that identifies the resource. Here is the hierarchy and pattern used for Atlases: 
 
 > * **Canvas**   
