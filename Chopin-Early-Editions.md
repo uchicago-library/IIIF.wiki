@@ -38,9 +38,9 @@
 ```
 "homepage": [
  {
-   "id": "http://node.uchicago.edu/collections/mappingchicagoland",
+   "id": "http://node.uchicago.edu/collections/chopin-early-editions",
    "type": "Text",
-   "label": {"en": ["Mapping Chicagoland"]},
+   "label": {"en": ["Chopin Early Editions"]},
    "format": "text/html"
   }
  ]  
