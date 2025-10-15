@@ -348,3 +348,8 @@
   ]
 ```
 
+# Sample Manifests
+* [Full-Book Atlas](https://github.com/uchicago-library/IIIF/blob/c61d2f3703ecc18fda86e39abec1b58ea6992bf2/mcl_sample_full_atlas_manifest.json)
+* [Individually Catalogued Atlas Map](https://github.com/uchicago-library/IIIF/blob/c61d2f3703ecc18fda86e39abec1b58ea6992bf2/mcl_sample_atlas_map_manifest.json)
+* [Sheet Map](https://github.com/uchicago-library/IIIF/blob/c61d2f3703ecc18fda86e39abec1b58ea6992bf2/mcl_sample_sheet_map_manifest.json)
+* [Sheet Map with Multiple Images](https://github.com/uchicago-library/IIIF/blob/c61d2f3703ecc18fda86e39abec1b58ea6992bf2/sheet-map-with-multiple-images.json)
