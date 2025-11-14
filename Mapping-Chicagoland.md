@@ -194,7 +194,7 @@
       "width": 7481,
       "items": [
         {
-          "id": "https://iiif-server.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000001/canvas/cover",
+          "id": "https://iiif-server.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000001/canvas/cover-page",
           "type": "AnnotationPage",
           "items": [
             {
