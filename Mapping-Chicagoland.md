@@ -90,7 +90,7 @@
       "format": "image/jpeg",
       "service": [
         {
-          "id": "https://iiif-server.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000001",
+          "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000001",
           "type": "ImageService2",
           "profile": "http://iiif.io/api/image/2/level2.json"
         }
@@ -116,22 +116,22 @@
 * The **`"id"` property** is a URI that identifies the resource. Here is the hierarchy and pattern used for Atlases: 
 
 > * **Canvas**   
-`"id": https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/canvas/8-digit-image-no`
+`"id": https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/canvas/8-digit-image-no`
 
 > * **AnnotationPage (painting annotations)**  
-`"id": https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/canvas/img_<8-digit-image-no> `
+`"id": https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/canvas/img_8-digit-image-no `
 
 > > * **Annotation (painting): Target**   
-> `"id": https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/annotation/img_<8-digit-image-no>`  
+> `"id": https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/annotation/img_8-digit-image-no`  
 
 > > > * **Annotation (painting): body:Image**   
-> > > `"id":https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/file.vaf.tif/full/full/0/default.jpg`  
+> > > `"id":https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/file.vaf.tif/full/full/0/default.jpg`  
 
 > > > > * **Annotation (painting): ImageService**   
-> > > > `"id":https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no`  
+> > > > `"id":https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no`  
   
 * The Canvas **`"target"`** should match the Canvas `"id"`
-> `"id": https://iiif-server.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/canvas/8-digit-image-no`
+> `"id": https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/canvas/8-digit-image-no`
 
 # Single-Sheet Specific Manifest Features 
 * Includes individually cataloged atlas sheet maps
@@ -170,7 +170,7 @@
 ```
 "rendering": [
  {
-   "id": "https://iiif-server.lib.uchicago.edu/object/ark:61001/b2XXXXXXXXXX/file.pdf",
+   "id": "https://iiif-image.lib.uchicago.edu/object/ark:61001/b2XXXXXXXXXX/file.pdf",
    "type": "Text",
    "label": {"en": ["Download as PDF"]},
    "format": "application/pdf"
@@ -235,7 +235,7 @@
    {
       "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000002/canvas/00000002",
       "type": "Canvas",
-      "label": { "en": ["Index Map"] },
+      "label": { "en": ["Index"] },
       "height": 9202,
       "width": 7495,
 
@@ -289,9 +289,9 @@
 * The URI structures `"id"` property should follow this pattern: `"https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXXX/range/toc"` 
 * The structures `"label"` should list `"Table of Contents"`
 * The `"range"` property:
-> * range `"id"` property should follow this pattern `"https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXXX/range/insert-range-label"`  
+> * range `"id"` property should follow this pattern `"https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXXX/range/insert-first-canvas-no-in-range"`  
 > > example:
-> > > For page types (i.e., cover, fly-leaf, pastedown): `"https://iiif-manifest.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/cover"`
+> > >  `"https://iiif-manifest.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/00000001"`
 
 > * canvas `"id"` property should have the corresponding canvas URI 
 
@@ -300,20 +300,20 @@
 ```
 "structures": [
     {
-      "id": "https://iiif-collection.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/toc",
+      "id": "https://iiif-manifest.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/toc",
       "type": "Range",
       "label": {"en": ["Table of Contents"]},
       "items": [
         {
-          "id": "https://iiif-manifest.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/cover",
+          "id": "https://iiif-manifest.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/00000001",
           "type": "Range",
           "label": { "en": ["Cover"] },
           "items": [
-            { "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000001/canvas/cover", "type": "Canvas" }
+            { "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000001/canvas/00000001", "type": "Canvas" }
           ]
         },
         {
-          "id": "https://iiif-manifest.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/Index",
+          "id": "https://iiif-manifest.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/00000002",
           "type": "Range",
           "label": { "en": ["Index"] },
           "items": [
@@ -321,7 +321,7 @@
           ]
         },
         {
-          "id": "https://iiif-manifest.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/body",
+          "id": "https://iiif-manifest.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/00000003",
           "type": "Range",
           "label": { "en": ["Body"] },
           "items": [
@@ -330,11 +330,11 @@
           ]
         },
         {
-          "id": "https://iiif-manifest.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/back-cover",
+          "id": "https://iiif-manifest.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/00000013",
           "type": "Range",
-          "label": { "en": ["Back Cover"] },
+          "label": { "en": ["Cover"] },
           "items": [
-            { "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000013/canvas/p13", "type": "Canvas" }
+            { "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000013/canvas/00000013", "type": "Canvas" }
           ]
         }
       ]
