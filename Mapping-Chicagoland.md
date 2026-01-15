@@ -159,6 +159,7 @@
 ```  
 
 ### Part Of Property for Atlas Sheets
+* Update 12/25 We are not utilizing the `"partOf"` property. We are instead creating an additional `"seeAlso"` that will contain the Node hyperlink to the object that is part of the item. 
 * Atlas sheet images that were individually cataloged have the `"partOf"` property at the manifest level, not at the canvas level. 
 > * The `"partOf"` property will have one item linked within the section, the full book atlas permalink that it corresponds to. 
 
