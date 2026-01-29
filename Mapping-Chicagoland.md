@@ -376,6 +376,8 @@
   ]
 ```
 ##  Collection-level Manifests for Multi-Volume Titles
+Collection-level IIIF manifests are used in the Mapping Chicagoland project to represent atlases that consist of multiple logical volumes or parts, while preserving clear navigation and viewer performance. This section outlines the IIIF modeling patterns used to generate a parent (collection-level) manifest that groups one or more volume-level atlas manifests into a coherent whole. It documents both standard approaches and known exceptions driven by atlas digitization practices, ARK assignment, and LDR directory structure. The following sections describe how atlas-level manifests are composed, how volume manifests are referenced, and how different multi-volume atlas scenarios—such as single versus multiple ARK IDs and shared versus separated directory structures—are handled in a consistent and predictable way.
+
 ### Multi-Volume Titles with a Single ARK ID
 ```
 {
