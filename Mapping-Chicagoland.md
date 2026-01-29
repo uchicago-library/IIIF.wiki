@@ -348,4 +348,106 @@
     }
   ]
 ```
+##  Collection-level Manifests for Multi-Volume Titles
+### Multi-Volume Titles with a Single ARK ID
+```
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://iiif-manifest/<ark-id>/collection.json",
+  "type": "Collection",
+  "label": {
+    "en": [
+      "<title>"
+    ]
+  },
+  "items": [
+    {
+      "id": "https://iiif-manifest/<ark-id>/00000001/manifest-1.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "<Volume 1>"
+        ]
+      }
+    },
+    {
+      "id": "https://iiif-manifest/<ark-id>/00000002/manifest-2.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "<Volume 2>"
+        ]
+      }
+    }
+  ]
+}
+```
 
+### Multi-Volume Titles with a Single ARK ID, Single Directory 
+
+```{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://iiif-manifest/<ark-id>/collection.json",
+  "type": "Collection",
+  "label": {
+    "en": [
+      "<title>"
+    ]
+  },
+  "items": [
+    {
+      "id": "https://iiif-manifest/<ark-id>/manifest-1.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "<Volume 1>"
+        ]
+      }
+    },
+    {
+      "id": "https://iiif-manifest/<ark-id>/manifest-2.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "<Volume 2>"
+        ]
+      }
+    }
+  ]
+}
+```
+
+### Multi-Volume Titles with Multiple ARK IDs
+
+```
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://iiif-manifest/<ark-id>/collection.json",
+  "type": "Collection",
+  "label": {
+    "en": [
+      "<title>"
+    ]
+  },
+  "items": [
+    {
+      "id": "https://iiif-manifest/<ark-id>/manifest.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "<Volume 1>"
+        ]
+      }
+    },
+    {
+      "id": "https://iiif-manifest/<ark-id>/manifest.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "<Volume 2>"
+        ]
+      }
+    }
+  ]
+}
+```
