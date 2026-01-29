@@ -382,7 +382,7 @@ Collection-level IIIF manifests are used in the Mapping Chicagoland project to r
 ```
 {
   "@context": "http://iiif.io/api/presentation/3/context.json",
-  "id": "https://iiif-manifest/<ark-id>/collection.json",
+  "id": "https://iiif-manifest/<ark-id>/manifest.json",
   "type": "Collection",
   "label": {
     "en": [
@@ -416,7 +416,7 @@ Collection-level IIIF manifests are used in the Mapping Chicagoland project to r
 
 ```{
   "@context": "http://iiif.io/api/presentation/3/context.json",
-  "id": "https://iiif-manifest/<ark-id>/collection.json",
+  "id": "https://iiif-manifest/<ark-id>/manifest.json",
   "type": "Collection",
   "label": {
     "en": [
@@ -451,7 +451,7 @@ Collection-level IIIF manifests are used in the Mapping Chicagoland project to r
 ```
 {
   "@context": "http://iiif.io/api/presentation/3/context.json",
-  "id": "https://iiif-manifest/<ark-id>/collection.json",
+  "id": "https://iiif-manifest/<ark-id>/manifest.json",
   "type": "Collection",
   "label": {
     "en": [
@@ -460,7 +460,7 @@ Collection-level IIIF manifests are used in the Mapping Chicagoland project to r
   },
   "items": [
     {
-      "id": "https://iiif-manifest/<ark-id>/manifest.json",
+      "id": "https://iiif-manifest/<ark-id>/manifest-1.json",
       "type": "Manifest",
       "label": {
         "en": [
@@ -469,7 +469,7 @@ Collection-level IIIF manifests are used in the Mapping Chicagoland project to r
       }
     },
     {
-      "id": "https://iiif-manifest/<ark-id>/manifest.json",
+      "id": "https://iiif-manifest/<ark-id>/manifest-1.json",
       "type": "Manifest",
       "label": {
         "en": [
