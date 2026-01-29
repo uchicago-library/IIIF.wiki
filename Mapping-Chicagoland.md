@@ -170,6 +170,9 @@
 
 # Atlas-Specific Manifest Features 
 
+## Pattern for File Naming for multiple PDFs
+`https://iiif-image.lib.uchicago.edu/object/ark:61001/b2tt28v9ms0r/file-1.pdf`
+
 ## Manifest-Level Features
 
 ### Rendering Property
@@ -184,6 +187,30 @@
  }
 ]  
 ```
+
+### Pattern for File Naming for multiple PDFs
+
+`https://iiif-image.lib.uchicago.edu/object/ark:61001/b2tt28v9ms0r/file-1.pdf`
+
+`https://iiif-image.lib.uchicago.edu/object/ark:61001/b2tt28v9ms0r/file-2.pdf`
+
+```
+"rendering": [
+ {
+   "id": "https://iiif-image.lib.uchicago.edu/object/ark:61001/<ark-id>/file-1.pdf",
+   "type": "Text",
+   "label": {"en": ["Volume 1: Download as PDF"]},
+   "format": "application/pdf"
+ },
+ {
+   "id": "https://iiif-image.lib.uchicago.edu/object/ark:61001/<ark-id>/file-2.pdf",
+   "type": "Text",
+   "label": {"en": ["Volume 2: Download as PDF"]},
+   "format": "application/pdf"
+  }
+]  
+```
+
 
 ## Canvas Level Features
 ### Non-Map Images
