@@ -325,7 +325,7 @@
 * The `"range"` property:
 > * range `"id"` property should follow this pattern `"https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXXX/range/insert-first-canvas-no-in-range"`  
 > > example:
-> > >  `"https://iiif-manifest.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/00000001"`
+> > >  `"https://iiif-manifest.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/00000001"` 
 
 > * canvas `"id"` property should have the corresponding canvas URI 
 
@@ -382,7 +382,7 @@ Collection-level IIIF manifests are used in the Mapping Chicagoland project to r
 ```
 {
   "@context": "http://iiif.io/api/presentation/3/context.json",
-  "id": "https://iiif-manifest/<ark-id>/manifest.json",
+  "id": "http://iiif-manifest.lib.uchicago.edu/<ark-id>/manifest.json",
   "type": "Collection",
   "label": {
     "en": [
@@ -391,7 +391,7 @@ Collection-level IIIF manifests are used in the Mapping Chicagoland project to r
   },
   "items": [
     {
-      "id": "https://iiif-manifest/<ark-id>/00000001/manifest.json",
+      "id": "http://iiif-manifest.lib.uchicago.edu/<ark-id>/00000001/manifest.json",
       "type": "Manifest",
       "label": {
         "en": [
@@ -400,7 +400,7 @@ Collection-level IIIF manifests are used in the Mapping Chicagoland project to r
       }
     },
     {
-      "id": "https://iiif-manifest/<ark-id>/00000002/manifest.json",
+      "id": "http://iiif-manifest.lib.uchicago.edu/<ark-id>/00000002/manifest.json",
       "type": "Manifest",
       "label": {
         "en": [
@@ -416,7 +416,7 @@ Collection-level IIIF manifests are used in the Mapping Chicagoland project to r
 
 ```{
   "@context": "http://iiif.io/api/presentation/3/context.json",
-  "id": "https://iiif-manifest/<ark-id>/manifest.json",
+  "id": "http://iiif-manifest.lib.uchicago.edu/<ark-id>/manifest.json",
   "type": "Collection",
   "label": {
     "en": [
@@ -425,7 +425,7 @@ Collection-level IIIF manifests are used in the Mapping Chicagoland project to r
   },
   "items": [
     {
-      "id": "https://iiif-manifest/<ark-id>/manifest-1.json",
+      "id": "http://iiif-manifest.lib.uchicago.edu/<ark-id>/manifest-1.json",
       "type": "Manifest",
       "label": {
         "en": [
@@ -434,7 +434,7 @@ Collection-level IIIF manifests are used in the Mapping Chicagoland project to r
       }
     },
     {
-      "id": "https://iiif-manifest/<ark-id>/manifest-2.json",
+      "id": "http://iiif-manifest.lib.uchicago.edu/<ark-id>/manifest-2.json",
       "type": "Manifest",
       "label": {
         "en": [
@@ -451,7 +451,7 @@ Collection-level IIIF manifests are used in the Mapping Chicagoland project to r
 ```
 {
   "@context": "http://iiif.io/api/presentation/3/context.json",
-  "id": "https://iiif-manifest/<ark-id>/manifest.json",
+  "id": "http://iiif-manifest.lib.uchicago.edu/<ark-id>/manifest.json",
   "type": "Collection",
   "label": {
     "en": [
@@ -460,7 +460,7 @@ Collection-level IIIF manifests are used in the Mapping Chicagoland project to r
   },
   "items": [
     {
-      "id": "https://iiif-manifest/<ark-id>/manifest-1.json",
+      "id": "http://iiif-manifest.lib.uchicago.edu/<ark-id>/manifest-1.json",
       "type": "Manifest",
       "label": {
         "en": [
@@ -469,7 +469,7 @@ Collection-level IIIF manifests are used in the Mapping Chicagoland project to r
       }
     },
     {
-      "id": "https://iiif-manifest/<ark-id>/manifest-1.json",
+      "id": "http://iiif-manifest.lib.uchicago.edu/<ark-id>/manifest-1.json",
       "type": "Manifest",
       "label": {
         "en": [
