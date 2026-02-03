@@ -125,10 +125,10 @@
 `"id": https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/canvas/8-digit-image-no`
 
 > * **AnnotationPage (painting annotations)**  
-`"id": https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/canvas/img_8-digit-image-no `
+`"id": https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/canvas/image_8-digit-image-no `
 
 > > * **Annotation (painting): Target**   
-> `"id": https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/annotation/img_8-digit-image-no`  
+> `"id": https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/annotation/image_8-digit-image-no`  
 
 > > > * **Annotation (painting): body:Image**   
 > > > `"id":https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/file.vaf.tif/full/full/0/default.jpg`  
@@ -229,11 +229,11 @@
       "width": 7481,
       "items": [
         {
-          "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000001/canvas/img_00000001",
+          "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000001/canvas/image_00000001",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000001/annotation/img_00000001",
+              "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000001/annotation/image_00000001",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
@@ -290,11 +290,11 @@
     ],
       "items": [
         {
-          "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000002/canvas/img_00000002",
+          "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000002/canvas/image_00000002",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000002/annotation/img_00000002",
+              "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000002/annotation/image_00000002",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
