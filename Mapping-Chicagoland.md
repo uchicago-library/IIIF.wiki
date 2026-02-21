@@ -9,14 +9,14 @@
 ```
 "@context":http://iiif.io/api/presentation/3/context.json"
 ```
-* The manifest level `"URI"`should point to the manifest server: `https://iiif-manifest.lub.uchicago.edu/b2XXXXXXXXXX`
+* The manifest level `"URI"`should point to the manifest server: `https://iiif-manifest.lib.uchicago.edu/<arkID>`
 * The manifest level **`"type"` property** will be set to `"Manifest"'
 * The manifest level **`"label"` property** will use the title of the object
 > * Pull this from the metadata extracted from OCHRE.
 > * For atlases, the titles will have the alternate title appended by separating the two with a period. 
 ## Behavior Property
-* The **`"behavior"`property** will be set to `"[individuals]"`
-> We are not using `"paged"` or `"unordered"`. The stakeholders would like to see each page of the atlas presented individually due to the number of atlases that have two-page spreads. Furthermore, they were concerned that presenting the images side by side might be confusing, given the type of information being displayed. 
+* The **`"behavior"`property** will be set to `"[individuals]"` for atlases or multi-sheet maps, `"[non-paged]"` for single sheet maps. 
+> Note for Atlases: We are not using `"paged"` or `"unordered"`. The stakeholders would like to see each page of the atlas presented individually due to the number of atlases that have two-page spreads. Furthermore, they were concerned that presenting the images side by side might be confusing, given the type of information being displayed. 
 ## Rights Property
 * For the **`"rights"` property** insert `"http://creativecommons.org/licenses/by-nc/4.0/"`
 ## Required Statement Property
@@ -24,13 +24,13 @@
 ```
 "requiredStatement":{
   "label": {"en": ["Attribution"]}, 
-  "value": {"en": {["insert-holding-institution"]}
+  "value": {"en": {["<holding_institution>"]}
 }
 ```
 ## Metadata Property
 * The project team identified the primary fields of metadata that should travel with the manifests for each map/atlas. 
 * The fields are pulled from OCHRE and then mapped into the manifests.
-* Blank fields can be deleted. 
+* Blank fields must be deleted. 
 
 ```
 "metadata": [
@@ -59,7 +59,7 @@
   { "label": { "en": ["Subject (Geographic)"] }, "value": { "en": ["[651 $a  (use FAST if $2=fast)]"] } },
 
   { "label": { "en": ["Genre/Form"] },          "value": { "en": ["[655 $a  ($2=fast or LCGFT) — repeat, do not concatenate]"] } },
-  { "label": { "en": ["Persistent Link"] },     "value": { "en": ["[https://ark.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX]"] } },
+  { "label": { "en": ["Persistent Link"] },     "value": { "en": ["[https://ark.lib.uchicago.edu/ark:61001/<arkID>]"] } },
 
   { "label": { "en": ["General Note"] },        "value": { "en": ["[500 $a — repeat, do not concatenate]"] } },
 
@@ -85,25 +85,28 @@
 ## Thumbnail Property
 * The **`"thumbnail"` property**
 > *  `"id"` should retain the same region, size, rotation, quality, and format across all manifests for the MCL project 
-> > `https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/00000001/file.vaf.tif/full/500,/0/default.jpg`
-> * For IIIF Image API, we utilize Image Service 2 (see below). 
+> > `https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif/full/max/0/default.jpg`
+> * For IIIF Image API, we utilize Image Service 3 (see below). 
 
 ```
 "thumbnail": [
     {
-      "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000001/file.vaf.tif/full/500,/0/default.jpg",
+      "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif/full/500,/0/default.jpg",
       "type": "Image",
       "format": "image/jpeg",
       "service": [
         {
-          "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000001",
-          "type": "ImageService2",
-          "profile": "http://iiif.io/api/image/2/level2.json"
+          "id": "https://iiif-image.lib.uchicago.edu/ark:61001/arkID/file.vaf.tif/",
+          "protocol": "http://iiif.io/api/image",
+          "type": "ImageService3",
+          "profile": "level2"
         }
           ]
         }
       ]  
 ```
+-----still editing everything below this line---------
+
 # Standard Canvas Level Features
 * For every image a canvas and corresponding annotation (motivation as "painting") are needed. 
 * For every canvas the image height and width are needed at the canvas level and at the annotation level. 
