@@ -96,7 +96,7 @@
       "format": "image/jpeg",
       "service": [
         {
-          "id": "https://iiif-image.lib.uchicago.edu/ark:61001/arkID/file.vaf.tif/",
+          "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif/",
           "protocol": "http://iiif.io/api/image",
           "type": "ImageService3",
           "profile": "level2"
@@ -105,13 +105,26 @@
         }
       ]  
 ```
------still editing everything below this line---------
 
 # Standard Canvas Level Features
 * For every image a canvas and corresponding annotation (motivation as "painting") are needed. 
 * For every canvas the image height and width are needed at the canvas level and at the annotation level. 
+
+--------editing everything below here----------
 ## Image Service API
-* The Image Service API should always be:  
+* The Image Service API should always be for a singular paged object:  
+```
+"service": [
+  {
+   "id":https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif
+   "type": "ImageService2",
+   "profile": http://iiif.io/api/image/2/level2.json
+  }
+]
+```  
+
+
+* The Image Service API should always be for a multiple paged object: 
 ```
 "service": [
   {
@@ -121,6 +134,8 @@
   }
 ]
 ```  
+
+
 ## ID Property
 * The **`"id"` property** is a URI that identifies the resource. Here is the hierarchy and pattern used for Atlases: 
 
