@@ -146,7 +146,7 @@
 `"id": https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/single/canvas/single`
 
 > * **AnnotationPage (painting annotations)**  
-`"id": https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/single/canvas/single`
+`"id": https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/single/canvas/image_single`
 
 > > * **Annotation (painting): Target**   
 > `"id": https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/single/annotation/image_single`  
