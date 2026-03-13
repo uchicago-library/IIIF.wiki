@@ -9,7 +9,7 @@
 ```
 "@context":http://iiif.io/api/presentation/3/context.json"
 ```
-* The manifest level `"URI"`should point to the manifest server: `https://iiif-manifest.lib.uchicago.edu/<arkID>`
+* The manifest level `"URI"` should point to the manifest server: `https://iiif-manifest.lib.uchicago.edu/<arkID>`
 * The manifest level **`"type"` property** will be set to `"Manifest"'
 * The manifest level **`"label"` property** will use the title of the object
 > * Pull this from the metadata extracted from OCHRE.
@@ -34,38 +34,38 @@
 
 ```
 "metadata": [
-  { "label": { "en": ["Title"] },               "value": { "en": ["[245 $a : $b / $c]"] } },
-  { "label": { "en": ["Alternative Title"] },   "value": { "en": ["[246]"] } },
-  { "label": { "en": ["Description"] },		"value": { "en": ["[short description of collection it is a part of]"] } },
-  { "label": { "en": ["Date"] },		"value": { "en": ["[YYYY]"] } },
-  { "label": { "en": ["Language"] },            "value": { "en": ["[008/35–37 → human-readable language]"] } },
+  { "label": { "en": ["Title"] },               "value": { "en": ["<245 $a : $b / $c>"] } },
+  { "label": { "en": ["Alternative Title"] },   "value": { "en": ["<246>"] } },
+  { "label": { "en": ["Description"] },		"value": { "en": ["<short description of collection it is a part of>"] } },
+  { "label": { "en": ["Date"] },		"value": { "en": ["<YYYY>"] } },
+  { "label": { "en": ["Language"] },            "value": { "en": ["<008/35–37 → human-readable language>"] } },
 
-  { "label": { "en": ["Creator"] },             "value": { "en": ["[100]"] } },
-  { "label": { "en": ["Creator"] },             "value": { "en": ["[110]"] } },
-  { "label": { "en": ["Creator"] },             "value": { "en": ["[111]"] } },
-  { "label": { "en": ["Place of Publication"] }, "value": { "en": ["[264 _1 $a]"] } },
-  { "label": { "en": ["Publisher"] },           "value": { "en": ["[264 _1 $b]"] } },
-  { "label": { "en": ["Date Issued"] },         "value": { "en": ["[264 _1 $c]"] } },
-  { "label": { "en": ["Copyright Date"] },      "value": { "en": ["[264 _4 $c]"] } },
+  { "label": { "en": ["Creator"] },             "value": { "en": ["<100>"] } },
+  { "label": { "en": ["Creator"] },             "value": { "en": ["<110>"] } },
+  { "label": { "en": ["Creator"] },             "value": { "en": ["<111>"] } },
+  { "label": { "en": ["Place of Publication"] }, "value": { "en": ["<264 _1 $a>"] } },
+  { "label": { "en": ["Publisher"] },           "value": { "en": ["<264 _1 $b>"] } },
+  { "label": { "en": ["Date Issued"] },         "value": { "en": ["<264 _1 $c>"] } },
+  { "label": { "en": ["Copyright Date"] },      "value": { "en": ["<264 _4 $c>"] } },
 
-  { "label": { "en": ["Contributor"] },         "value": { "en": ["[700]"] } },
-  { "label": { "en": ["Contributor"] },         "value": { "en": ["[710]"] } },
+  { "label": { "en": ["Contributor"] },         "value": { "en": ["<700>"] } },
+  { "label": { "en": ["Contributor"] },         "value": { "en": ["<710>"] } },
 
-  { "label": { "en": ["Scale"] },               "value": { "en": ["[255 $a]"] } },
+  { "label": { "en": ["Scale"] },               "value": { "en": ["<255 $a>"] } },
 
-  { "label": { "en": ["Subject"] },             "value": { "en": ["[600 $a $c $d $q  (use FAST if $2=fast)]"] } },
-  { "label": { "en": ["Subject"] },             "value": { "en": ["[610 $a  ($2 source)]"] } },
-  { "label": { "en": ["Subject"] },             "value": { "en": ["[650 $a  ($2 source)]"] } },
-  { "label": { "en": ["Subject (Geographic)"] }, "value": { "en": ["[651 $a  (use FAST if $2=fast)]"] } },
+  { "label": { "en": ["Subject"] },             "value": { "en": ["<600 $a $c $d $q  (use FAST if $2=fast)>"] } },
+  { "label": { "en": ["Subject"] },             "value": { "en": ["<610 $a  ($2 source)>"] } },
+  { "label": { "en": ["Subject"] },             "value": { "en": ["<650 $a  ($2 source)>"] } },
+  { "label": { "en": ["Subject (Geographic)"] }, "value": { "en": ["<651 $a  (use FAST if $2=fast)>"] } },
 
-  { "label": { "en": ["Genre/Form"] },          "value": { "en": ["[655 $a  ($2=fast or LCGFT) — repeat, do not concatenate]"] } },
-  { "label": { "en": ["Persistent Link"] },     "value": { "en": ["[https://ark.lib.uchicago.edu/ark:61001/<arkID>]"] } },
+  { "label": { "en": ["Genre/Form"] },          "value": { "en": ["<655 $a  ($2=fast or LCGFT) — repeat, do not concatenate>"] } },
+  { "label": { "en": ["Persistent Link"] },     "value": { "en": ["<https://ark.lib.uchicago.edu/ark:61001/<arkID>>"] } },
 
-  { "label": { "en": ["General Note"] },        "value": { "en": ["[500 $a — repeat, do not concatenate]"] } },
+  { "label": { "en": ["General Note"] },        "value": { "en": ["<500 $a — repeat, do not concatenate>"] } },
 
-  { "label": { "en": ["Access Rights"] },       "value": { "en": ["[506]"] } },
-  { "label": { "en": ["Rights"] },              "value": { "en": ["[540]"] } },
-  { "label": { "en": ["Copyright Status"] },    "value": { "en": ["[542]"] } }
+  { "label": { "en": ["Access Rights"] },       "value": { "en": ["<506>"] } },
+  { "label": { "en": ["Rights"] },              "value": { "en": ["<540>"] } },
+  { "label": { "en": ["Copyright Status"] },    "value": { "en": ["<542>"] } }
 ]
 ```  
 
@@ -111,15 +111,16 @@
 * For every canvas the image height and width are needed at the canvas level and at the annotation level. 
 
 --------editing everything below here----------
-## Image Service API
-* The Image Service API should always be for a singular paged object:  
+## Image Service API for Each Canvas
+* The Image Service API should always be for a single page object:  
 ```
 "service": [
-  {
-   "id":https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif
-   "type": "ImageService2",
-   "profile": http://iiif.io/api/image/2/level2.json
-  }
+    {
+      "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif/",
+      "protocol": "http://iiif.io/api/image",
+      "type": "ImageService3",
+      "profile": "level2"
+    }
 ]
 ```  
 
@@ -127,35 +128,59 @@
 * The Image Service API should always be for a multiple paged object: 
 ```
 "service": [
-  {
-   "id":https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-id 
-   "type": "ImageService2",
-   "profile": http://iiif.io/api/image/2/level2.json
-  }
+    {
+      "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/<imageNum>/file.vaf.tif/",
+      "protocol": "http://iiif.io/api/image",
+      "type": "ImageService3",
+      "profile": "level2"
+    }
 ]
 ```  
 
 
-## ID Property
+## ID Property or URI Patterns
+### For a single page object
 * The **`"id"` property** is a URI that identifies the resource. Here is the hierarchy and pattern used for Atlases: 
 
 > * **Canvas**   
-`"id": https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/canvas/8-digit-image-no`
+`"id": https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/single/canvas/single`
 
 > * **AnnotationPage (painting annotations)**  
-`"id": https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/canvas/image_8-digit-image-no `
+`"id": https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/single/canvas/single`
 
 > > * **Annotation (painting): Target**   
-> `"id": https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/annotation/image_8-digit-image-no`  
+> `"id": https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/single/annotation/image_single`  
 
 > > > * **Annotation (painting): body:Image**   
-> > > `"id":https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/file.vaf.tif/full/full/0/default.jpg`  
+> > > `"id":https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif/full/max/0/default.jpg`  
 
 > > > > * **Annotation (painting): ImageService**   
-> > > > `"id":https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no`  
+> > > > `"id":https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif`  
   
 * The Canvas **`"target"`** should match the Canvas `"id"`
-> `"id": https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX/8-digit-image-no/canvas/8-digit-image-no`
+> `"id": https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/single/canvas/single`
+
+### For a multiple paged object
+* The **`"id"` property** is a URI that identifies the resource. Here is the hierarchy and pattern used for Atlases: 
+
+> * **Canvas**   
+`"id": https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/<imageNum>/canvas/<imageNum>`
+
+> * **AnnotationPage (painting annotations)**  
+`"id": https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/<imageNum>/canvas/image_<imageNum> `
+
+> > * **Annotation (painting): Target**   
+> `"id": https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/<imageNum>/annotation/image_<imageNum>`  
+
+> > > * **Annotation (painting): body:Image**   
+> > > `"id":https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/<imageNum>/file.vaf.tif/full/max/0/default.jpg`  
+
+> > > > * **Annotation (painting): ImageService**   
+> > > > `"id":https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/<imageNum>/file.vaf.tif`  
+  
+* The Canvas **`"target"`** should match the Canvas `"id"`
+> `"id": https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/<imageNum>/canvas/<imageNum>`
+
 
 # Single-Sheet Specific Manifest Features 
 * Includes individually cataloged atlas sheet maps
@@ -163,17 +188,21 @@
 ### See Also Property
 * Single sheet images have the `"seeAlso"` property at the manifest level, not at the canvas level. 
 > * The `"seeAlso"` property will have one item linked within the section:
-> > * AllMaps Annotation Link: `https://annotations.allmaps.org/maps/XXXXXXXXXXXXXXX/`
+> > * AllMaps Annotation Link Types:
+> > >  * For MCL Maps: `https://annotations.allmaps.org/maps/<allmaps_identifier>/` 
+> > >  * For SSMC Maps: `https://annotations.allmaps.org/images/<allmaps_identifier>/` 
+
 
 ```
-       "seeAlso": [
+  "seeAlso": [
     {
-      "id": "https://viewer.allmaps.org/?url=https://annotations.allmaps.org/maps/2af28f87acc654ff/",
-      "type": "Dataset",
-      "format": "application/json",
-      "label": { "en": ["Allmaps Georeferencing Data for Map"] },
-      "profile": "https://allmaps.org/profile/georeference"
-     }
+      "id": "https://annotations.allmaps.org/maps/8dc6ced5da6b8b34",
+      "type": "AnnotationPage",
+      "format": "application/ld+json",
+      "label": { "en": ["Allmaps Georeferencing Data"] },
+      "profile": "http://iiif.io/api/extension/georef"
+    }
+  ]
 ```  
 
 ### Part Of Property for Atlas Sheets
@@ -182,23 +211,30 @@
 > * The `"partOf"` property will have one item linked within the section, the full book atlas permalink that it corresponds to. 
 
 ```
-       "partOf": [{"id": "http://iiif-manifest.lib.uchicago.edu/b2XXXXXXXXXX", "type": "Manifest"}],
+       "partOf": [{"id": "http://iiif-manifest.lib.uchicago.edu/<arkID>", "type": "Manifest"}],
 ```    
 
 
 # Atlas-Specific Manifest Features 
+## PDF File Naming Patterns
+### File Naming Pattern for a Single PDF
+`https://iiif-image.lib.uchicago.edu/object/ark:61001/<arkID>/file.pdf`
 
-## Pattern for File Naming for multiple PDFs
-`https://iiif-image.lib.uchicago.edu/object/ark:61001/b2tt28v9ms0r/file-1.pdf`
+### File Naming Pattern for Multi-part PDFs
+
+`https://iiif-image.lib.uchicago.edu/object/ark:61001/<arkID>/file-1.pdf`
+
+`https://iiif-image.lib.uchicago.edu/object/ark:61001/<arkID>/file-2.pdf`
 
 ## Manifest-Level Features
 
 ### Rendering Property
 * The **`"rendering"` property** provides the URI of an alternate representation of the current resource, in this case, a structured PDF.
+* For a single pdf:
 ```
 "rendering": [
  {
-   "id": "https://iiif-image.lib.uchicago.edu/object/ark:61001/b2XXXXXXXXXX/file.pdf",
+   "id": "https://iiif-image.lib.uchicago.edu/object/ark:61001/<arkID>/file.pdf",
    "type": "Text",
    "label": {"en": ["Download as PDF"]},
    "format": "application/pdf"
@@ -206,12 +242,7 @@
 ]  
 ```
 
-### Pattern for File Naming for multiple PDFs
-
-`https://iiif-image.lib.uchicago.edu/object/ark:61001/b2tt28v9ms0r/file-1.pdf`
-
-`https://iiif-image.lib.uchicago.edu/object/ark:61001/b2tt28v9ms0r/file-2.pdf`
-
+* For multi part pdfs:
 ```
 "rendering": [
  {
@@ -235,40 +266,119 @@
 * Non-map content refers to pages that do not contain map content and were not georeferenced (i.e., Covers, pastedowns, fly-leaves, and table of contents)
 * The **`"label"` property** for each canvas is reliant on the structuring data generated by the MCL team. 
 
-* **Here is an example of a canvas:**  
+* **Here is an example of a single page object canvas:**  
 
 ```
 "items": [
     {
-      "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000001/canvas/00000001,
+      "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/single/canvas/single,
       "type": "Canvas",
       "label": { "en": ["Cover"] },
       "height": 9259,
       "width": 7481,
       "items": [
         {
-          "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000001/canvas/image_00000001",
+          "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/single/canvas/image_single",
           "type": "AnnotationPage",
           "items": [
             {
-              "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000001/annotation/image_00000001",
+              "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/single/annotation/image_single",
               "type": "Annotation",
               "motivation": "painting",
               "body": {
-                "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000001/file.vaf.tif/full/full/0/default.jpg",
+                "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif/full/max/0/default.jpg",
                 "type": "Image",
                 "format": "image/jpeg",
                 "height": 9259,
                 "width": 7481,
                 "service": [
                   {
-                    "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000001",
-                    "type": "ImageService2",
-                    "profile": "http://iiif.io/api/image/2/level2.json"
+                    "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif",
+                    "protocol": "http://iiif.io/api/image",
+                    "type": "ImageService3",
+                    "profile": "level2"
                   }
                 ]
               },
-              "target": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000001/canvas/00000001" 
+              "target": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/single/canvas/single" 
+            }
+          ]
+        }
+      ]
+    },
+```  
+
+* **Here is an example of a multi page object canvas array:**  
+
+```
+"items": [
+    {
+      "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/00000001/canvas/00000001,
+      "type": "Canvas",
+      "label": { "en": ["Cover"] },
+      "height": 9259,
+      "width": 7481,
+      "items": [
+        {
+          "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/00000001/canvas/image_00000001",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/00000001/annotation/image_00000001",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/00000001/file.vaf.tif/full/max/0/default.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "height": 9259,
+                "width": 7481,
+                "service": [
+                  {
+                    "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/00000001/file.vaf.tif",
+                    "protocol": "http://iiif.io/api/image",
+                    "type": "ImageService3",
+                    "profile": "level2"
+                  }
+                ]
+              },
+              "target": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/00000001/canvas/00000001" 
+            }
+          ]
+        }
+      ]
+    },
+        {
+      "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkId>/00000002/canvas/00000002,
+      "type": "Canvas",
+      "label": { "en": ["Pastedown"] },
+      "height": 9258,
+      "width": 7482,
+      "items": [
+        {
+          "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/00000002/canvas/image_00000002",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/00000002/annotation/image_00000002",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/00000002/file.vaf.tif/full/max/0/default.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "height": 9258,
+                "width": 7482,
+                "service": [
+                  {
+                    "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/00000002/file.vaf.tif",
+                    "protocol": "http://iiif.io/api/image",
+                    "type": "ImageService3",
+                    "profile": "level2"
+                  }
+                ]
+              },
+              "target": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/00000002/canvas/00000002" 
             }
           ]
         }
@@ -279,8 +389,8 @@
 ### Map Images
 * Map images will follow the same rules as above, with a `"seeAlso"` property added at the canvas level. 
 > * The `"seeAlso"` property will have two items linked within the section:
-> > * AllMaps Annotation Link: `https://annotations.allmaps.org/maps/XXXXXXXXXXXXXXX/`
-> > * Individually cataloged item: `https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXX`
+> > * AllMaps Annotation Link: `https://annotations.allmaps.org/<allmaps URL>`
+> > * Individually cataloged item: `https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>`
 
 * **Here is an example of a canvas:**  
 ```
@@ -299,11 +409,11 @@
       "label": { "en": ["Individually Cataloged Map"] },
     },
     {
-      "id": "https://viewer.allmaps.org/?url=https://annotations.allmaps.org/maps/2af28f87acc654ff/",
-      "type": "Dataset",
-      "format": "application/json",
-      "label": { "en": ["Allmaps Georeferencing Data for Map"] },
-      "profile": "https://allmaps.org/profile/georeference"
+      "id": "https://annotations.allmaps.org/maps/2af28f87acc654ff/",
+      "type": "AnnotationPage",
+      "format": "application/ld+json",
+      "label": { "en": ["Allmaps Georeferencing Data"] },
+      "profile": "http://iiif.io/api/extension/georef"
      }
     ],
       "items": [
@@ -316,16 +426,17 @@
               "type": "Annotation",
               "motivation": "painting",
               "body": {
-                "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000002/full/full/0/default.jpg",
+                "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000002/file.vaf.tif/full/max/0/default.jpg",
                 "type": "Image",
                 "format": "image/jpeg",
                 "height": 9202,
                 "width": 7495,
                 "service": [
                   {
-                    "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000002",
-                    "type": "ImageService2",
-                    "profile": "http://iiif.io/api/image/2/level2.json"
+                    "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000002/file.vaf.tif",
+                    "protocol": "http://iiif.io/api/image
+                    "type": "ImageService3",
+                    "profile": "level2"
                   }
                 ]
               },
@@ -337,13 +448,13 @@
     },  
 ```  
 
-## Structures
-* The URI structures `"id"` property should follow this pattern: `"https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXXX/range/toc"` 
+## Structures for Atlases and Multi-Sheet Objects
+* The URI structures `"id"` property should follow this pattern: `"https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/range/toc"` 
 * The structures `"label"` should list `"Table of Contents"`
 * The `"range"` property:
-> * range `"id"` property should follow this pattern `"https://iiif-image.lib.uchicago.edu/ark:61001/b2XXXXXXXXXXX/range/insert-first-canvas-no-in-range"`  
+> * range `"id"` property should follow this pattern `"https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/range/<range-number>"`  
 > > example:
-> > >  `"https://iiif-manifest.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/00000001"` 
+> > >  `"https://iiif-manifest.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/1"` 
 
 > * canvas `"id"` property should have the corresponding canvas URI 
 
@@ -357,7 +468,7 @@
       "label": {"en": ["Table of Contents"]},
       "items": [
         {
-          "id": "https://iiif-manifest.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/00000001",
+          "id": "https://iiif-manifest.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/1",
           "type": "Range",
           "label": { "en": ["Cover"] },
           "items": [
@@ -365,7 +476,7 @@
           ]
         },
         {
-          "id": "https://iiif-manifest.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/00000002",
+          "id": "https://iiif-manifest.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/2",
           "type": "Range",
           "label": { "en": ["Index"] },
           "items": [
@@ -373,7 +484,7 @@
           ]
         },
         {
-          "id": "https://iiif-manifest.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/00000003",
+          "id": "https://iiif-manifest.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/3",
           "type": "Range",
           "label": { "en": ["Body"] },
           "items": [
@@ -382,7 +493,7 @@
           ]
         },
         {
-          "id": "https://iiif-manifest.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/00000013",
+          "id": "https://iiif-manifest.lib.uchicago.edu/object/ark:61001/b2v51db9xg91/range/4",
           "type": "Range",
           "label": { "en": ["Cover"] },
           "items": [
