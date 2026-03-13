@@ -1,8 +1,8 @@
 # Sample Manifests
-* [Full-Book Atlas](https://github.com/uchicago-library/IIIF/blob/c61d2f3703ecc18fda86e39abec1b58ea6992bf2/mcl_sample_full_atlas_manifest.json)
-* [Individually Catalogued Atlas Map](https://github.com/uchicago-library/IIIF/blob/c61d2f3703ecc18fda86e39abec1b58ea6992bf2/mcl_sample_atlas_map_manifest.json)
-* [Sheet Map](https://github.com/uchicago-library/IIIF/blob/c61d2f3703ecc18fda86e39abec1b58ea6992bf2/mcl_sample_sheet_map_manifest.json)
-* [Sheet Map with Multiple Images](https://github.com/uchicago-library/IIIF/blob/d1aa84bd9430e4ef6cf72d3ca2265cc44f534240/mcl_sheet-map-with-multiple-images.json)
+* [Full-Book Atlas](https://github.com/uchicago-library/IIIF/blob/ed10a91292971352d8b979e2ae05e487986e6359/full_atlas_template)
+* [Individually Catalogued Atlas Map](https://github.com/uchicago-library/IIIF/blob/ed10a91292971352d8b979e2ae05e487986e6359/atlas_single_sheet_template)
+* [Sheet Map](https://github.com/uchicago-library/IIIF/blob/ed10a91292971352d8b979e2ae05e487986e6359/sheet_map_template)
+* [Sheet Map with Multiple Images](https://github.com/uchicago-library/IIIF/blob/ed10a91292971352d8b979e2ae05e487986e6359/multi_image_maps_template)
 
 # Standard Manifest-Level Features
 * We are using IIIF Presentation API 3 so the **`@context`** will point to that:
