@@ -204,6 +204,41 @@
     }
   ]
 ```  
+#### Multiple Sub-links within `seeAlso` Property
+
+```
+    "seeAlso": [
+      {
+          "id": "https://annotations.allmaps.org/maps/167473e4e1d35298/",
+          "type": "AnnotationPage",
+          "format": "application/ld+json",
+          "label": { "en": ["Allmaps Georeferencing Data for Map 1"]},
+          "profile": "http://iiif.io/api/extension/georef"
+      },
+      {
+          "id": "https://annotations.allmaps.org/maps/d13c8f070e09eff2/",
+          "type": "AnnotationPage",
+          "format": "application/ld+json",
+          "label": { "en": ["Allmaps Georeferencing Data for Map 2"] },
+          "profile": "http://iiif.io/api/extension/georef"
+      },
+      {
+          "id": "https://annotations.allmaps.org/maps/e1fa0b99ec6cda05/",
+          "type": "AnnotationPage",
+          "format": "application/ld+json",
+          "label": { "en": ["Allmaps Georeferencing Data for Map 3"] },
+          "profile": "http://iiif.io/api/extension/georef"
+      },
+        {
+          "id": "https://annotations.allmaps.org/maps/2af28f87acc654ff/",
+          "type": "Dataset",
+          "format": "text/html",
+          "label": { "en": ["see Individually Cataloged Page"] }
+        }
+    ],
+```
+
+
 
 ### Part Of Property for Atlas Sheets
 * Update 12/25 We are not utilizing the `"partOf"` property. We are instead creating an additional `"seeAlso"` that will contain the Node hyperlink to the object that is part of the item. 
