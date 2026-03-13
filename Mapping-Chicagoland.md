@@ -229,12 +229,12 @@
           "label": { "en": ["Allmaps Georeferencing Data for Map 3"] },
           "profile": "http://iiif.io/api/extension/georef"
       },
-        {
-          "id": "https://annotations.allmaps.org/maps/2af28f87acc654ff/",
-          "type": "Dataset",
-          "format": "text/html",
-          "label": { "en": ["see Individually Cataloged Page"] }
-        }
+      {
+        "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>",
+        "type": "Dataset",
+        "format": "application/json",
+        "label": { "en": ["Individually Cataloged Map"] },
+      },
     ],
 ```
 
