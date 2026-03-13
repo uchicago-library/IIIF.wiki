@@ -3,6 +3,8 @@
 * [Individually Catalogued Atlas Map](https://github.com/uchicago-library/IIIF/blob/ed10a91292971352d8b979e2ae05e487986e6359/atlas_single_sheet_template)
 * [Sheet Map](https://github.com/uchicago-library/IIIF/blob/ed10a91292971352d8b979e2ae05e487986e6359/sheet_map_template)
 * [Sheet Map with Multiple Images](https://github.com/uchicago-library/IIIF/blob/ed10a91292971352d8b979e2ae05e487986e6359/multi_image_maps_template)
+* [SSMC Example Manifest](https://github.com/uchicago-library/IIIF/blob/bd16bceff84c9f55f837a47cbba470366d9fff43/SSMC_example_manifest.json)
+
 
 # Standard Manifest-Level Features
 * We are using IIIF Presentation API 3 so the **`@context`** will point to that:
