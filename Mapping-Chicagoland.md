@@ -98,7 +98,7 @@
       "format": "image/jpeg",
       "service": [
         {
-          "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif/",
+          "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif/info.json",
           "protocol": "http://iiif.io/api/image",
           "type": "ImageService3",
           "profile": "level2"
@@ -118,7 +118,7 @@
 ```
 "service": [
     {
-      "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif/",
+      "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif/info.json",
       "protocol": "http://iiif.io/api/image",
       "type": "ImageService3",
       "profile": "level2"
@@ -131,7 +131,7 @@
 ```
 "service": [
     {
-      "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/<imageNum>/file.vaf.tif/",
+      "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/<imageNum>/file.vaf.tif/info.json",
       "protocol": "http://iiif.io/api/image",
       "type": "ImageService3",
       "profile": "level2"
@@ -157,7 +157,7 @@
 > > > `"id":https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif/full/max/0/default.jpg`  
 
 > > > > * **Annotation (painting): ImageService**   
-> > > > `"id":https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif`  
+> > > > `"id":https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif/info.json`  
   
 * The Canvas **`"target"`** should match the Canvas `"id"`
 > `"id": https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/single/canvas/single`
@@ -178,7 +178,7 @@
 > > > `"id":https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/<imageNum>/file.vaf.tif/full/max/0/default.jpg`  
 
 > > > > * **Annotation (painting): ImageService**   
-> > > > `"id":https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/<imageNum>/file.vaf.tif`  
+> > > > `"id":https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/<imageNum>/file.vaf.tif/info.json`  
   
 * The Canvas **`"target"`** should match the Canvas `"id"`
 > `"id": https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/<imageNum>/canvas/<imageNum>`
@@ -202,7 +202,7 @@
       "type": "AnnotationPage",
       "format": "application/ld+json",
       "label": { "en": ["Allmaps Georeferencing Data"] },
-      "profile": "http://iiif.io/api/extension/georef"
+      "profile": "https://iiif.io/api/extension/georef"
     }
   ]
 ```  
@@ -215,21 +215,21 @@
           "type": "AnnotationPage",
           "format": "application/ld+json",
           "label": { "en": ["Allmaps Georeferencing Data for Map 1"]},
-          "profile": "http://iiif.io/api/extension/georef"
+          "profile": "https://iiif.io/api/extension/georef"
       },
       {
           "id": "https://annotations.allmaps.org/maps/d13c8f070e09eff2/",
           "type": "AnnotationPage",
           "format": "application/ld+json",
           "label": { "en": ["Allmaps Georeferencing Data for Map 2"] },
-          "profile": "http://iiif.io/api/extension/georef"
+          "profile": "https://iiif.io/api/extension/georef"
       },
       {
           "id": "https://annotations.allmaps.org/maps/e1fa0b99ec6cda05/",
           "type": "AnnotationPage",
           "format": "application/ld+json",
           "label": { "en": ["Allmaps Georeferencing Data for Map 3"] },
-          "profile": "http://iiif.io/api/extension/georef"
+          "profile": "https://iiif.io/api/extension/georef"
       },
       {
         "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>",
@@ -330,7 +330,7 @@
                 "width": 7481,
                 "service": [
                   {
-                    "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif",
+                    "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif/info.json",
                     "protocol": "http://iiif.io/api/image",
                     "type": "ImageService3",
                     "profile": "level2"
@@ -372,7 +372,7 @@
                 "width": 7481,
                 "service": [
                   {
-                    "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/00000001/file.vaf.tif",
+                    "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/00000001/file.vaf.tif/info.json",
                     "protocol": "http://iiif.io/api/image",
                     "type": "ImageService3",
                     "profile": "level2"
@@ -408,7 +408,7 @@
                 "width": 7482,
                 "service": [
                   {
-                    "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/00000002/file.vaf.tif",
+                    "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/00000002/file.vaf.tif/info.json",
                     "protocol": "http://iiif.io/api/image",
                     "type": "ImageService3",
                     "profile": "level2"
@@ -470,7 +470,7 @@
                 "width": 7495,
                 "service": [
                   {
-                    "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000002/file.vaf.tif",
+                    "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000002/file.vaf.tif/info.json",
                     "protocol": "http://iiif.io/api/image
                     "type": "ImageService3",
                     "profile": "level2"
