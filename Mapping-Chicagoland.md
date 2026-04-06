@@ -87,7 +87,7 @@
 ## Thumbnail Property
 * The **`"thumbnail"` property**
 > *  `"id"` should retain the same region, size, rotation, quality, and format across all manifests for the MCL project 
-> > `https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif/full/max/0/default.jpg`
+> > `https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif/full/500,/0/default.jpg`
 > * For IIIF Image API, we utilize Image Service 3 (see below). 
 
 ```
@@ -98,7 +98,7 @@
       "format": "image/jpeg",
       "service": [
         {
-          "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif/info.json",
+          "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif/",
           "protocol": "http://iiif.io/api/image",
           "type": "ImageService3",
           "profile": "level2"
@@ -131,7 +131,7 @@
 ```
 "service": [
     {
-      "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/<imageNum>/file.vaf.tif/info.json",
+      "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/<imageNum>/file.vaf.tif/",
       "protocol": "http://iiif.io/api/image",
       "type": "ImageService3",
       "profile": "level2"
@@ -157,7 +157,7 @@
 > > > `"id":https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif/full/max/0/default.jpg`  
 
 > > > > * **Annotation (painting): ImageService**   
-> > > > `"id":https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif/info.json`  
+> > > > `"id":https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif/`  
   
 * The Canvas **`"target"`** should match the Canvas `"id"`
 > `"id": https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/single/canvas/single`
@@ -178,7 +178,7 @@
 > > > `"id":https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/<imageNum>/file.vaf.tif/full/max/0/default.jpg`  
 
 > > > > * **Annotation (painting): ImageService**   
-> > > > `"id":https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/<imageNum>/file.vaf.tif/info.json`  
+> > > > `"id":https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/<imageNum>/file.vaf.tif/`  
   
 * The Canvas **`"target"`** should match the Canvas `"id"`
 > `"id": https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/<imageNum>/canvas/<imageNum>`
@@ -330,7 +330,7 @@
                 "width": 7481,
                 "service": [
                   {
-                    "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif/info.json",
+                    "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/file.vaf.tif/",
                     "protocol": "http://iiif.io/api/image",
                     "type": "ImageService3",
                     "profile": "level2"
@@ -372,7 +372,7 @@
                 "width": 7481,
                 "service": [
                   {
-                    "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/00000001/file.vaf.tif/info.json",
+                    "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/00000001/file.vaf.tif/",
                     "protocol": "http://iiif.io/api/image",
                     "type": "ImageService3",
                     "profile": "level2"
@@ -408,7 +408,7 @@
                 "width": 7482,
                 "service": [
                   {
-                    "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/00000002/file.vaf.tif/info.json",
+                    "id": "https://iiif-image.lib.uchicago.edu/ark:61001/<arkID>/00000002/file.vaf.tif/",
                     "protocol": "http://iiif.io/api/image",
                     "type": "ImageService3",
                     "profile": "level2"
@@ -470,7 +470,7 @@
                 "width": 7495,
                 "service": [
                   {
-                    "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000002/file.vaf.tif/info.json",
+                    "id": "https://iiif-image.lib.uchicago.edu/ark:61001/b2v51db9xg91/00000002/file.vaf.tif/",
                     "protocol": "http://iiif.io/api/image
                     "type": "ImageService3",
                     "profile": "level2"
