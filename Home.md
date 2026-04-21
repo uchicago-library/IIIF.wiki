@@ -8,4 +8,5 @@ Welcome to the IIIF wiki!
 * [Mapping Chicagoland](https://github.com/uchicago-library/IIIF/wiki/Mapping-Chicagoland)
 * [Chopin Early Editions](https://github.com/uchicago-library/IIIF/wiki/Chopin-Early-Editions)
 * [Rose and Chess](https://github.com/uchicago-library/IIIF/wiki/Rose-and-Chess)
+* [Yerkes Observatory Historical Collection](https://github.com/uchicago-library/IIIF/wiki/Yerkes-Observatory-Historical-Collection)
 
